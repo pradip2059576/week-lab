@@ -1,0 +1,39 @@
+Week 2: Research Question and Hypothesis
+
+Topic: Internet of Things (IoT) and Smart Farming: How Cyber Security Can Be Applied To Smart Farming Systems
+
+Research question
+
+What is the connection between the application of cyber security controls (for instance device authentication, encrypted communications and intrusion detection) and the frequency of security breaches within IoT based Smart Agriculture Systems?
+
+Hypothesis
+
+Smart farms that use several layers of cyber-security protection will have fewer security breaches in one year than those who don't.
+
+Evaluation
+
+Research question: good
+
+This sentence clearly identifies the variables being used (security controls and number of incidents) as well as the setting in which those variables are being examined (IoT-based smart farms).
+
+Researchable: incidents can be counted and controls can be identified.
+
+Smart Farming Security is an understudied area of research according to relevant literature.
+
+Hypothesis: good
+
+The incident count between two different groups of farms can be compared; this is directional, testable and falsifiable.
+
+Directly matches the research question.
+
+States a time frame and gives examples of what counts as security controls.
+
+Weaknesses and refinements
+
+Farm incidents are often under-reported, so data may be unreliable.
+
+The relationship between having more control and fewer accidents does not mean that one caused the other; other factors such as the size of the farm and the amount of knowledge/skill required to operate machinery could be involved.
+
+Farms that have some control measures may find that they are detecting more problems than they would otherwise, possibly hiding any benefit.
+
+The first step would be to evaluate farms that are approximately the same size, use a standard method to describe what constitutes "multi-layer controls," and rely on incident logs to collect data instead of relying on farm owners' self-reported data.
