@@ -1,0 +1,33 @@
+Paper 1: Security and privacy in agricultural IoT
+M. A. Ferrag, L. Shu, X. Yang, A. Derhab, and L. Maglaras, "Security and privacy for green IoT-based agriculture: Review, blockchain solutions, and challenges," IEEE Access, vol. 8, pp. 32031-32053, 2020, doi: 10.1109/ACCESS.2020.2973178.
+Reviewing the literature regarding agricultural IoT architectures, threats and blockchain-based protection, assessing the authors' classification of privacy, integrity and availability risks, and evaluating if the proposed controls have been evaluated on resource-constrained devices.
+Paper 2: Smart agriculture technologies and security
+A review of smart agriculture: Development modes, technologies, security and privacy challenges. X. Yang et al., IEEE/CAA Journal of Automatica Sinica, Vol. 8, No. 2, pp. 273–302, 2021, doi: 10.1109/JAS.2020.1003536.
+A survey of various agricultural development methods, enabling technologies, and security protections was conducted. The survey compared authentication, cryptography, physical protection, and privacy protections. It also considered if the breadth of the survey limited the depth of the evaluations.
+Paper 3: Intrusion detection in Agriculture 4.0
+The reference is as follows: M. A. Ferrag, L. Shu, O. Friha, and X. Yang, “Cyber Security Intrusion Detection for Agriculture 4.0: Machine Learning-Based Solutions, Datasets, and Future Directions,” IEEE/CAA Journal of Automatica Sinica, Volume 9, Number 3, Pages 407-436, Year 2022, DOI: 10.1109/JAS.2021.1004344.
+Review of Machine Learning Intrusion Detection, Evaluation Metrics, Public Datasets, and Implementation Frameworks. Consider if the benchmark results are applicable to farms with dynamic network environments. Analyze the effect of false positives (false alarms) and cost of computing resources.
+
+
+IoT-BASED SMART FARMING
+Sensors • gateways • cloud • automation
+
+↓
+
+Yang et al. (2021) — Technology and application context
+Precision agriculture • security requirements
+
+↓
+
+Ferrag et al. (2020) — Threats and preventive controls
+Privacy • authentication • encryption • blockchain
+
+↓
+
+Ferrag et al. (2022) — Detection and monitoring
+Machine learning • datasets • evaluation metrics
+
+↓
+
+SHARED RESEARCH GAP
+Affordable controls and validation under real farm conditions
