@@ -55,6 +55,12 @@ How can cybersecurity measures protect connected devices, farm data and critical
 | Pasca et al. (2025) | Experimental IoT framework using machine learning. | Sensor faults can affect cyberattack detection. | Further testing of detection methods is needed. |
 | Zahid et al. (2026) | Systematic mapping study of existing research. | Many security solutions lack deployment readiness. | Larger agricultural testbeds are required. |
 | Demestichas et al. (2020) | Literature review of agricultural IoT security. | Identified security threats and mitigation strategies. | Provides background for evaluating agricultural cybersecurity measures. |
+| Gupta et al. (2020) | Review of security and privacy in a multilayer smart farming architecture. | Identifies risks across connected devices, communications and applications. | Shows where safeguards are needed. Further testing can establish how well specific safeguards work on farms. |
+| Ferrag et al. (2020) | Review and classification of security threats and protections for agricultural IoT. | Groups threats by the security properties affected, including authentication, confidentiality and availability. | Helps match safeguards to security goals. On-farm costs and performance need further evaluation. |
+| Bui et al. (2024) | Systematic review of cyber threat intelligence sources and techniques. | Classifies threat information sources and relates them to smart farming infrastructure. | Shows how threat information can support monitoring. Its practical usefulness for farm operators needs evaluation. |
+| Maraveas et al. (2024) | Narrative review of cybersecurity threats and mitigation in Agriculture 4.0 and 5.0. | Highlights outdated software and weak security practices and discusses staff training and policy. | Shows how farm practices support technical safeguards. The affordability of these measures across farms needs further study. |
+| Campoverde-Molina & Luján-Mora (2025) | Systematic literature review of 58 documents. | Synthesises findings on threats, intrusion detection, case studies and security frameworks. | Shows which defences have been studied. Further comparisons could establish how well results transfer between farms. |
+| Ferreira et al. (2025) | Experimental evaluation of intrusion detection using the Farm-Flow agricultural IoT dataset. | Evaluated models achieved an F1 score above 0.90 for identifying malicious traffic in the benchmark. | Provides a farm-specific benchmark. Detection reliability and false alarms still need evaluation across different farm networks. |
 
 ### Common Themes and Research Gap
 
@@ -112,6 +118,12 @@ graph TD
 | Pasca et al. (2025) | ✓ | | ✓ | | ✓ |
 | Zahid et al. (2026) | ✓ | | ✓ | ✓ | ✓ |
 | Demestichas et al. (2020) | ✓ | ✓ | | ✓ | |
+| Gupta et al. (2020) | ✓ | ✓ | | ✓ | ✓ |
+| Ferrag et al. (2020) | ✓ | ✓ | | ✓ | ✓ |
+| Bui et al. (2024) | | | ✓ | | ✓ |
+| Maraveas et al. (2024) | ✓ | | ✓ | ✓ | ✓ |
+| Campoverde-Molina & Luján-Mora (2025) | ✓ | | ✓ | ✓ | ✓ |
+| Ferreira et al. (2025) | | | ✓ | | ✓ |
 
 ### 5.5 Literature Map
 
@@ -138,6 +150,12 @@ graph TD
     K --> N
     L --> N
     M --> N
+    B --> O["Gupta et al. (2020): layered security"]
+    B --> P["Ferrag et al. (2020): authentication and privacy"]
+    C --> Q["Bui et al. (2024): threat intelligence"]
+    C --> R["Campoverde-Molina and Luján-Mora (2025): intrusion detection and frameworks"]
+    C --> S["Ferreira et al. (2025): network traffic benchmark"]
+    D --> T["Maraveas et al. (2024): training and security practices"]
 ```
 
 ### 5.6 References
@@ -149,3 +167,15 @@ Kuntke, F., Romanenko, V., Linsner, S., Steinbrink, E. and Reuter, C. (2022) ‘
 Pasca, E.M., Delinschi, D., Erdei, R., Baraian, I. and Matei, O.D. (2025) ‘A vulnerable-by-design IoT sensor framework for cybersecurity in smart agriculture’, *Agriculture*, vol. 15, no. 12, article 1253. Available at: https://doi.org/10.3390/agriculture15121253
 
 Zahid, F., Chen, X., Sohail, S., Li, B. and Ooi, M.P.L. (2026) ‘Systematic mapping study to assess security landscape for IoT-based smart farming systems’, *Computers & Security*, vol. 162, article 104790. Available at: https://doi.org/10.1016/j.cose.2025.104790
+
+Gupta, M., Abdelsalam, M., Khorsandroo, S. and Mittal, S. (2020) ‘Security and privacy in smart farming: Challenges and opportunities’, *IEEE Access*, 8, pp. 34564–34584. https://doi.org/10.1109/ACCESS.2020.2975142
+
+Ferrag, M.A., Shu, L., Yang, X., Derhab, A. and Maglaras, L. (2020) ‘Security and privacy for green IoT-based agriculture: Review, blockchain solutions, and challenges’, *IEEE Access*, 8, pp. 32031–32053. https://doi.org/10.1109/ACCESS.2020.2973178
+
+Bui, H.T. et al. (2024) ‘Agriculture 4.0 and beyond: Evaluating cyber threat intelligence sources and techniques in smart farming ecosystems’, *Computers & Security*, 140, article 103754. https://doi.org/10.1016/j.cose.2024.103754
+
+Maraveas, C., Rajarajan, M., Arvanitis, K.G. and Vatsanidou, A. (2024) ‘Cybersecurity threats and mitigation measures in agriculture 4.0 and 5.0’, *Smart Agricultural Technology*, 9, article 100616. https://doi.org/10.1016/j.atech.2024.100616
+
+Campoverde-Molina, M. and Luján-Mora, S. (2025) ‘Cybersecurity in smart agriculture: A systematic literature review’, *Computers & Security*, 150, article 104284. https://doi.org/10.1016/j.cose.2024.104284
+
+Ferreira, R., Bispo, I.A., Rabadão, C., Santos, L. and Costa, R.L. de C. (2025) ‘Farm-flow dataset: Intrusion detection in smart agriculture based on network flows’, *Computers and Electrical Engineering*, 121, article 109892. https://doi.org/10.1016/j.compeleceng.2024.109892
